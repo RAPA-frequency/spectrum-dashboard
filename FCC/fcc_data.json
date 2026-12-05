@@ -2,6 +2,15 @@
   {
     "bureau": "무선통신국 (WTB)",
     "type": "Notice",
+    "title_ko": "WTB, 알래스카 연결 기금에 대한 7개 이동통신 사업자의 계획 승인",
+    "title_en": "WTB Approves Seven Mobile Providers' Plans for the Alaska Connect Fund",
+    "summary": "FCC(미국 연방통신위원회)의 무선통신국(WTB)은 알래스카 커넥트 기금에 참여하기로 결정한 8개 이동통신 사업자 중 7개의 성과 계획을 승인했습니다. 이 조치는 알래스카의 원거리 지역에 고비용 지원을 제공하여 5G 및 4G LTE 서비스를 확장하고, 저렴하고 신뢰할 수 있는 고속 브로드밴드 서비스를 지속적으로 제공하기 위한 것입니다. 또한, WTB는 이러한 사업자들의 추가 지원 지역을 반영한 업데이트된 적격 지역 지도(EA Map) 버전 2.0을 발표하였으며, 이는 향후 2034년까지 알래스카의 이동통신 서비스 개선에 기여할 것으로 기대됩니다.",
+    "date": "Dec 4, 2026",
+    "link": "https://www.fcc.gov/document/wtb-approves-seven-mobile-providers-plans-alaska-connect-fund"
+  },
+  {
+    "bureau": "무선통신국 (WTB)",
+    "type": "Notice",
     "title_ko": "WTB, 2027년 FCC Form 855 HAC 인증 제출 기간 발표",
     "title_en": "WTB announces 2027 Filing Window for FCC Form 855 HAC Certification",
     "summary": "FCC(미국 연방통신위원회)의 무선통신국(WTB)은 보청기 호환성 인증을 위한 FCC Form 855 제출 창이 2027년 1월 25일에 개방되고 2월 23일에 종료될 예정임을 발표했습니다. 이는 기술 업데이트 지연으로 인한 일정 변경입니다. 또한, 이 기회를 통해 핸드셋 제조업체와 서비스 제공업체에게 해당 제출 창 동안 FCC Form 855를 제출하여 위원회의 보청기 호환성 규정을 준수해야 함을 상기시킵니다. 제출자는 핸드셋 제조업체용과 서비스 제공업체용 두 가지 버전의 양식을 사용할 수 있으며, 올바른 양식을 제출하는 것이 중요합니다.",
