@@ -2,6 +2,33 @@
   {
     "bureau": "무선통신국 (WTB)",
     "type": "Notice",
+    "title_ko": "FCC, 초당적 허가 개혁 법안 시행 시작",
+    "title_en": "FCC Begins Implementation of Bipartisan Permitting Reform Law",
+    "summary": "FCC(미국 연방통신위원회)의 무선통신국(WTB)은 오늘, 트럼프 대통령이 서명한 양당 합의의 미국 경제 및 일자리 법안(BAAJA)의 시행을 시작했다고 발표했습니다. 이 법안은 브로드밴드 인프라 프로젝트의 구축을 위한 규제 완화를 제공하며, FCC의 Build America Agenda와 기존의 환경 정책 개혁을 지원하는 중요한 조치입니다. BAAJA는 연방 허가 절차를 간소화하여 민간 투자를 촉진하고, 미국 기업들이 안정적으로 투자 및 일자리를 창출할 수 있도록 할 것입니다. FCC는 또한 이 법안이 국가 역사 보존법(NHPA) 규정에 미치는 영향을 검토하기 위해 공공 의견을 수렴할 예정입니다.",
+    "date": "Dec 15, 2026",
+    "link": "https://www.fcc.gov/document/fcc-begins-implementation-bipartisan-permitting-reform-law"
+  },
+  {
+    "bureau": "공학기술처 (OET)",
+    "type": "Notice",
+    "title_ko": "FCC, RL 스페이스의 80억 달러 규모 이리디움 인수 승인",
+    "title_en": "FCC Approves RL Space's $8 Billion Acquisition of Iridium",
+    "summary": "FCC(미국 연방통신위원회)의 우주국은 Rocket Lab(이하 RL Space)의 Iridium 인수 신청을 승인했습니다. 이번 인수는 약 80억 달러 규모로, RL Space의 제조 및 발사 능력과 Iridium의 위성 통신 네트워크를 통합하여 새로운 수직 통합 경쟁자를 창출할 것입니다. 이로 인해 D2D(디바이스 간 직접 통신) 서비스, PNT(위치, 항법 및 타이밍) 서비스, IoT(사물인터넷) 및 생명 안전 서비스의 범위와 품질이 향상될 것으로 기대됩니다. FCC는 이번 거래가 Iridium의 위성 네트워크에 대한 투자를 지원하고, 고급 통신 및 안전 서비스의 확장을 촉진할 것이라고 밝혔습니다.",
+    "date": "Dec 15, 2026",
+    "link": "https://www.fcc.gov/document/fcc-approves-rl-spaces-8-billion-acquisition-iridium-0"
+  },
+  {
+    "bureau": "우주국 (Space)",
+    "type": "Notice",
+    "title_ko": "FCC, RL 스페이스의 80억 달러 규모 이리디움 인수 승인",
+    "title_en": "FCC Approves RL Space's $8 Billion Acquisition of Iridium",
+    "summary": "FCC(미국 연방통신위원회)의 우주국은 Rocket Lab(이하 RL Space)의 Iridium 인수 신청을 승인하였습니다. 이번 인수는 약 80억 달러 규모로, RL Space의 제조 및 발사 능력과 Iridium의 위성 통신 네트워크 및 L대역 스펙트럼을 통합하여 새로운 수직 통합 경쟁자를 창출할 것입니다. 이로 인해 위성 기반 서비스의 범위와 품질이 향상되고, D2D 서비스, PNT 서비스, IoT 및 생명 안전 서비스의 발전이 기대됩니다. FCC는 이번 거래가 공공의 이익에 부합하며, Iridium의 위성 네트워크에 대한 투자를 지원하고, 고급 통신 및 안전 서비스의 비용을 절감할 것이라고 밝혔습니다.",
+    "date": "Dec 15, 2026",
+    "link": "https://www.fcc.gov/document/fcc-approves-rl-spaces-8-billion-acquisition-iridium-0"
+  },
+  {
+    "bureau": "무선통신국 (WTB)",
+    "type": "Notice",
     "title_ko": "WTB, 폴라리스 CIS 인증 신청 및 면제에 대한 의견 요청",
     "title_en": "WTB Seeks Comment on Polaris CIS Certification Application and Waiver",
     "summary": "FCC(미국 연방통신위원회)의 무선통신국(WTB)은 Polaris Wireless, Inc.의 밀수품 차단 시스템 인증 신청 및 면제 요청에 대한 의견을 구합니다. 본 신청은 Polaris가 하드웨어 배치 없이도 시스템을 운영할 수 있다는 이유로, 관련 규정의 정의에 대한 면제를 요청하고 있으며, 이와 함께 시스템이 밀수품 차단 시스템 정의에 부합한다는 선언적 판결을 요청하고 있습니다. 이해관계자들은 해당 신청서 및 면제 요청에 대해 검토하고 의견을 제출할 수 있으며, FCC는 이를 통해 밀수품 차단 시스템의 인증 절차를 투명하게 진행할 예정입니다.",
