@@ -2,6 +2,15 @@
   {
     "bureau": "무선통신국 (WTB)",
     "type": "Notice",
+    "title_ko": "에코스타 기금 수정 명령",
+    "title_en": "EchoStar Fund Modification Order",
+    "summary": "FCC(미국 연방통신위원회)의 무선통신국(WTB)은 EchoStar Corporation이 AT&T 및 SpaceX에 라이센스를 판매하는 조건으로 설정한 24억 달러 규모의 신탁 기금의 조건을 수정하기로 결정했습니다. 이는 DISH Wireless와 그 채권자들이 과거 및 현재의 손해배상 청구를 신속히 해결하고, 기금의 목적에 부합하는 효율적인 배상을 촉진하기 위한 조치입니다. 특히, 2026년 12월 31일까지 일회성 배분을 허용함으로써, 기금의 잔여액이 여전히 충분히 남아있어 향후 청구에 대한 지급에도 영향을 미치지 않을 것으로 보입니다. 이러한 결정은 채권자들에게 신속한 배상을 제공하고, 기금의 공정한 분배를 유지하는 데 기여할 것입니다.",
+    "date": "Dec 18, 2026",
+    "link": "https://www.fcc.gov/document/echostar-fund-modification-order"
+  },
+  {
+    "bureau": "무선통신국 (WTB)",
+    "type": "Notice",
     "title_ko": "WTB, 상위 C-밴드 클리어링하우스 선정에 대한 의견 요청",
     "title_en": "WTB Seeks Comment on Upper C-Band Clearinghouse Selection",
     "summary": "FCC(미국 연방통신위원회)의 무선통신국(WTB)은 제안된 상부 C-밴드 클리어링하우스 선정자가 관련 선정 기준을 충족하는지에 대한 의견을 요청합니다. 이는 상부 C-밴드 R&O에 따라 설정된 절차에 따라 이루어지며, 선정자는 중립적이고 독립적인 기관으로서 이해 상충이 없어야 합니다. 선정위원회는 Summit Ridge Group, LLC를 클리어링하우스 선정자로 통보하였으며, 이에 대한 의견 수렴 후 최종 결정을 내릴 예정입니다. 이 과정에서 선정 기준이 충족되지 않을 경우, 선정 절차는 다시 시작될 것입니다.",
