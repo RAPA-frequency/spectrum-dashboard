@@ -2,6 +2,42 @@
   {
     "bureau": "무선통신국 (WTB)",
     "type": "Notice",
+    "title_ko": "WTB, 최종 상위 C밴드 비용 카탈로그 및 일괄 지급 PN 발표",
+    "title_en": "WTB Releases Final Upper C-Band Cost Catalog and Lump Sum PN",
+    "summary": "FCC(미국 연방통신위원회)의 무선통신국(WTB)은 상위 C-대역 전환 비용에 대한 최종 비용 카탈로그를 발표하고, 일시불 지급 선택을 위한 절차 및 기한을 안내했습니다. 이번 조치는 위성, 미디어 및 무선 이해관계자 간의 형평성을 고려하여, 기존 지구국 운영자들이 선택할 수 있는 일시불 지급 금액을 명확히 하고, 전환 비용에 대한 합리적이고 필요한 비용을 보상받을 수 있도록 하는 것입니다. 또한, 일시불 지급을 선택한 지구국 운영자는 공식 전환 과정에서 제외되며, 해당 사이트에 대한 전환 작업을 스스로 책임져야 합니다. 이와 함께, 상위 C-대역 전환에 필요한 비용 범위에 대한 추가 지침을 제공하여, 청구자들이 보다 유연하게 실제 비용을 추구할 수 있도록 지원할 예정입니다.",
+    "date": "Dec 21, 2026",
+    "link": "https://www.fcc.gov/document/wtb-releases-final-upper-c-band-cost-catalog-and-lump-sum-pn"
+  },
+  {
+    "bureau": "무선통신국 (WTB)",
+    "type": "Notice",
+    "title_ko": "주 및 지방 정부 드론 지원 연장 명령 180일 추가",
+    "title_en": "Order Extending Support of SLTT Drone Efforts for Additional 180 Days",
+    "summary": "FCC(미국 연방통신위원회)의 무선통신국(WTB), 공학기술처(OET), 공공안전 및 국토안보국(PSHSB), 우주국(SB), 미디어국(MB)은 주, 지방, 부족 및 영토 법 집행 및 교정 기관에 대해 무인 항공기 시스템(C-UAS) 운영을 위한 특별 임시 권한을 부여했습니다. 이 조치는 SAFER SKIES 법안에 따라 공공 안전을 위협하는 무인 항공기(UAS)의 위험을 완화하기 위한 것으로, 해당 기관들은 승인된 시스템 목록에 따라 운영해야 하며, 2026년 12월 30일부터 180일간 유효합니다. 이러한 권한 연장은 훈련된 법 집행 및 교정 인력이 C-UAS 시스템을 활용하여 공공 안전을 보호할 수 있도록 하기 위한 필수 조치입니다.",
+    "date": "Dec 21, 2026",
+    "link": "https://www.fcc.gov/document/order-extending-support-sltt-drone-efforts-additional-180-days"
+  },
+  {
+    "bureau": "무선통신국 (WTB)",
+    "type": "Notice",
+    "title_ko": "WTB, ICOM의 DSC VHF 라디오 승인 요청에 대한 의견 요청",
+    "title_en": "WTB seeks comment on ICOM'S request for authorization of DSC VHF radio",
+    "summary": "FCC(미국 연방통신위원회)의 무선통신국(WTB)은 Icom America, Inc.가 제출한 면제 요청에 대한 의견을 구하고 있습니다. Icom은 다수의 해양 라디오를 장착한 선박에서 보조 DSC 경고음을 비활성화할 수 있는 기능을 추가하기 위해 관련 규정의 면제를 요청하고 있으며, 이는 긴급 상황에서의 혼란을 줄이고 해양 안전을 증진하기 위한 조치입니다. Icom은 이 요청이 국제전기통신연합(ITU)의 업데이트된 권고안에 기반하고 있으며, 다수의 DSC 장비가 동시에 작동할 때 발생할 수 있는 문제를 해결하기 위한 것이라고 설명하고 있습니다.",
+    "date": "Dec 21, 2026",
+    "link": "https://www.fcc.gov/document/wtb-seeks-comment-icoms-request-authorization-dsc-vhf-radio"
+  },
+  {
+    "bureau": "공학기술처 (OET)",
+    "type": "Notice",
+    "title_ko": "FCC, 신뢰할 수 있는 시험실을 위한 사전 승인 지침 프로세스 간소화",
+    "title_en": "FCC Streamlines Pre-Approval Guidance Process for Trusted Test Labs",
+    "summary": "FCC(미국 연방통신위원회)의 공학기술처(OET)는 신뢰할 수 있는 시험실에서 테스트된 전자 기기에 대한 신속한 사전 승인 지침(Fast-Track Pre-Approval Guidance, PAG) 프로세스를 간소화한다고 발표했습니다. 이번 조치는 미국 시장에 진입하기 전, 22개 기술 범주에 해당하는 기기들이 추가적인 PAG 절차를 거쳐야 하는 부담을 줄여주며, 특히 16개 항목에 대해서는 PAG 절차를 면제합니다. 이를 통해 소비자에게 신속하게 기기를 제공하고, 미국 내 시험실에서의 테스트를 장려하여 국가 안보를 강화하고, 제조업체의 국내 생산을 촉진할 것으로 기대됩니다. OET는 또한 PAG 절차를 거쳐야 하는 기기에 대해 우선 심사를 제공하여, 평균 심사 시간을 2주로 단축할 계획입니다.",
+    "date": "Dec 21, 2026",
+    "link": "https://www.fcc.gov/document/fcc-streamlines-pre-approval-guidance-process-trusted-test-labs"
+  },
+  {
+    "bureau": "무선통신국 (WTB)",
+    "type": "Notice",
     "title_ko": "에코스타 기금 수정 명령",
     "title_en": "EchoStar Fund Modification Order",
     "summary": "FCC(미국 연방통신위원회)의 무선통신국(WTB)은 EchoStar Corporation이 AT&T 및 SpaceX에 라이센스를 판매하는 조건으로 설정한 24억 달러 규모의 신탁 기금의 조건을 수정하기로 결정했습니다. 이는 DISH Wireless와 그 채권자들이 과거 및 현재의 손해배상 청구를 신속히 해결하고, 기금의 목적에 부합하는 효율적인 배상을 촉진하기 위한 조치입니다. 특히, 2026년 12월 31일까지 일회성 배분을 허용함으로써, 기금의 잔여액이 여전히 충분히 남아있어 향후 청구에 대한 지급에도 영향을 미치지 않을 것으로 보입니다. 이러한 결정은 채권자들에게 신속한 배상을 제공하고, 기금의 공정한 분배를 유지하는 데 기여할 것입니다.",
