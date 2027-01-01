@@ -1,5 +1,14 @@
 [
   {
+    "bureau": "우주국 (Space)",
+    "type": "Notice",
+    "title_ko": "FCC, 우주에 두 번째 데이터 센터 세트 승인",
+    "title_en": "FCC Authorizes a Second Set of Data Centers in Space",
+    "summary": "FCC(미국 연방통신위원회)의 우주국은 Starcloud의 저궤도 데이터 센터 운영 신청을 승인하여 최대 88,000개의 데이터 센터를 배치할 수 있도록 허가했습니다. 이번 결정은 미국의 우주 및 초지능 분야에서의 리더십을 강화하기 위한 것으로, FCC는 혁신과 경쟁을 지속적으로 지원하고 있습니다. Starcloud는 이 승인에 따라 신속하게 데이터 센터를 배치하고, 위성 시스템의 명령 및 제어를 유지하며, 광학 네트워크를 보완하기 위한 무선 주파수 통신을 활용할 예정입니다. 이러한 조치는 미국의 상업적 우주 기술 발전에 기여하고, 경제적 기회를 창출하는 데 중요한 역할을 할 것입니다.",
+    "date": "Dec 31, 2026",
+    "link": "https://www.fcc.gov/document/fcc-authorizes-second-set-data-centers-space"
+  },
+  {
     "bureau": "무선통신국 (WTB)",
     "type": "Notice",
     "title_ko": "NHPA 리프레시 PN 의견 제출 기한 연장 요청 거부 명령",
